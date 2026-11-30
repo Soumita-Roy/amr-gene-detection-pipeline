@@ -3,7 +3,8 @@
 An end-to-end bioinformatics workflow built in Python and Linux to screen bacterial plasmid sequences against a multi-gene panel of clinically critical antibiotic resistance genes (**blaNDM-1**, **mcr-1**, and **mecA**).
 
 ## Pipeline Visualization
-![AMR BLAST Bit Scores](amr_blast_chart.png)
+<img width="602" height="337" alt="image" src="https://github.com/user-attachments/assets/d76fd6b9-aa5c-43b8-8e69-281dc62d4701" />
+
 
 ## Tools & Technologies
 * **Data Retrieval:** Biopython (`Bio.Entrez`) & NCBI Nucleotide Database
